@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "rcodezero-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.rcodezero-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

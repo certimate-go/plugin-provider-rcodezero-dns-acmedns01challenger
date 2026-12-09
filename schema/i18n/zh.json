@@ -1,0 +1,6 @@
+{
+  "plugin.rcodezero-dns.name": "RcodeZero",
+  "plugin.rcodezero-dns.description": "通过 RcodeZero 完成 ACME DNS-01 验证。",
+  "plugin.rcodezero-dns.access.apiToken": "API 令牌",
+  "plugin.rcodezero-dns.config.httpTimeout": "HTTP 超时"
+}

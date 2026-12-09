@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "rcodezero-dns",
+  "access_provider_type": "rcodezero-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "rcodezero-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.rcodezero-dns.name",
+  "description": "ACME DNS-01 via RcodeZero."
+}

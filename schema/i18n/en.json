@@ -1,0 +1,6 @@
+{
+  "plugin.rcodezero-dns.name": "RcodeZero",
+  "plugin.rcodezero-dns.description": "ACME DNS-01 via RcodeZero.",
+  "plugin.rcodezero-dns.access.apiToken": "API token",
+  "plugin.rcodezero-dns.config.httpTimeout": "API request timeout in seconds"
+}
